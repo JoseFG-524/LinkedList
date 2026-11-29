@@ -1,6 +1,5 @@
-﻿namespace ServicioRutas;
-
-namespace RutaDomiciliario.Core;
+﻿using Backend;
+namespace Lectores.CargarMapa;
 
 /// <summary>Resumen de lo que se cargó más la ruta calculada.</summary>
 public sealed record ResultadoPlanificacion(

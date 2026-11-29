@@ -1,8 +1,9 @@
 ﻿namespace Lectores;
-
+using GrafoDirigido;
+using Backend;
 using System.Globalization;
 
-namespace RutaDomiciliario.Core;
+//namespace RutaDomiciliario.Core;
 
 public static class Lectores
 {

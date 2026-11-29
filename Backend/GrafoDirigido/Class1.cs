@@ -1,7 +1,6 @@
-﻿namespace GrafoDirigido;
-
-namespace RutaDomiciliario.Core;
-
+﻿using Backend;
+namespace GrafoDirigido;
+//namespace RutaDomiciliario.Core;
 /// <summary>Resultado de correr Dijkstra desde un nodo origen hacia todos los demás.</summary>
 public sealed class ResultadoDijkstra
 {

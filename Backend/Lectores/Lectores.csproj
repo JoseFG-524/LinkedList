@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Backend\RutaDomiciliario.csproj" />
+    <ProjectReference Include="..\GrafoDirigido\GrafoDirigido.csproj" />
+  </ItemGroup>
+
 </Project>

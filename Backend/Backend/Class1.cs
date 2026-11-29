@@ -1,7 +1,5 @@
 ﻿namespace Backend;
-
-namespace RutaDomiciliario.Core;
-
+//namespace RutaDomiciliario.Core;
 public enum TipoParada { Recogida, Entrega }
 
 public sealed record Arista(string Destino, int Metros);
